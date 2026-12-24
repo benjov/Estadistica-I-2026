@@ -126,3 +126,16 @@ Las fechas están sujetas a cambios por acuerdo del grupo.
 
 \* Este tema podría evaluarse de forma parcial dependiendo del avance del
 curso.
+
+## Licencia
+
+© 2026 Benjamín Oliva-Vázquez.
+
+- **Código** (`03 Código/`): [licencia MIT](LICENSE).
+- **Textos** (`01 Temario y Notas/` y `02 Laboratorios/`): [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](LICENSE-CC-BY-NC-SA-4.0.txt).
+
+Estas licencias no cubren el material siguiente, que conserva los términos de su fuente o de sus autores:
+
+- Los datos del INEGI y de la CRE.
+- Las tablas de distribuciones de probabilidad.
+- Las citas, los datos y las figuras que se atribuyan a otros autores.
