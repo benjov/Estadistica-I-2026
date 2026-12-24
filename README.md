@@ -137,5 +137,4 @@ curso.
 Estas licencias no cubren el material siguiente, que conserva los términos de su fuente o de sus autores:
 
 - Los datos del INEGI y de la CRE.
-- Las tablas de distribuciones de probabilidad.
 - Las citas, los datos y las figuras que se atribuyan a otros autores.
